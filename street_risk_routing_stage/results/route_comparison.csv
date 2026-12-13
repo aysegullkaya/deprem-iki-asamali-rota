@@ -1,0 +1,13 @@
+Model,Trips crossing damage,Extra length (median),No route,ms per route
+Shortest path (no damage information),0.5000,0.0000,0.0000,
+CatBoost,0.0733,0.0367,0.0000,12.8527
+Random Forest,0.0567,0.0431,0.0000,12.8577
+Extra Trees,0.0733,0.0440,0.0000,12.9108
+HistGradientBoosting,0.0767,0.0316,0.0000,13.2029
+XGBoost,0.0667,0.0478,0.0000,12.6371
+LightGBM,0.0533,0.0493,0.0000,12.6790
+k-Nearest Neighbours,0.1067,0.0385,0.0000,12.5053
+Logistic Regression,0.1067,0.0383,0.0000,12.5443
+MLP,0.1233,0.0372,0.0000,12.2354
+SVM (RBF),0.1433,0.1150,0.0000,12.3495
+Rule: distance to damage,0.0833,0.0611,0.0000,12.1325

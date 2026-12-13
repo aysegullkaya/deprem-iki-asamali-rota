@@ -1,0 +1,11 @@
+{
+ "n_streets": 17458,
+ "n_damaged": 293,
+ "base_rate": 0.016783136670867223,
+ "n_blocks": 73,
+ "folds": 10,
+ "inner_folds": 3,
+ "trips": 300,
+ "izmir_streets": 72030,
+ "izmir_damaged": 19
+}

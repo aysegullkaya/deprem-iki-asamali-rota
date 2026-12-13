@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.DS_Store
+.ipynb_checkpoints/
+street_risk_routing_stage/cache/
+street_risk_routing_stage/catboost_info/
+*.docx
+*.pt
+*.pth

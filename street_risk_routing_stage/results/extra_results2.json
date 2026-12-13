@@ -1,0 +1,90 @@
+{
+ "friedman": {
+  "chi2": 29.896969696969677,
+  "p": 0.00045678495596159825,
+  "n_folds": 9,
+  "mean_rank": {
+   "HistGradientBoosting": 3.44,
+   "Logistic Regression": 4.44,
+   "Random Forest": 4.44,
+   "CatBoost": 4.56,
+   "XGBoost": 4.56,
+   "Extra Trees": 5.44,
+   "MLP": 5.56,
+   "k-Nearest Neighbours": 5.67,
+   "LightGBM": 6.89,
+   "SVM (RBF)": 10.0
+  }
+ },
+ "wilcoxon_vs_xgboost": [
+  {
+   "model": "SVM (RBF)",
+   "median_diff": -0.29600000000000004,
+   "p": 0.00390625,
+   "p_holm": 0.03515625
+  },
+  {
+   "model": "LightGBM",
+   "median_diff": -0.03309999999999999,
+   "p": 0.0546875,
+   "p_holm": 0.4375
+  },
+  {
+   "model": "HistGradientBoosting",
+   "median_diff": 0.022800000000000042,
+   "p": 0.359375,
+   "p_holm": 1.0
+  },
+  {
+   "model": "k-Nearest Neighbours",
+   "median_diff": -0.03789999999999999,
+   "p": 0.42578125,
+   "p_holm": 1.0
+  },
+  {
+   "model": "Extra Trees",
+   "median_diff": -0.007299999999999973,
+   "p": 0.49609375,
+   "p_holm": 1.0
+  },
+  {
+   "model": "MLP",
+   "median_diff": -0.024899999999999978,
+   "p": 0.5703125,
+   "p_holm": 1.0
+  },
+  {
+   "model": "CatBoost",
+   "median_diff": -0.018000000000000016,
+   "p": 0.8203125,
+   "p_holm": 1.0
+  },
+  {
+   "model": "Random Forest",
+   "median_diff": 0.016700000000000048,
+   "p": 0.8203125,
+   "p_holm": 1.0
+  },
+  {
+   "model": "Logistic Regression",
+   "median_diff": 0.03839999999999999,
+   "p": 0.91015625,
+   "p_holm": 1.0
+  }
+ ],
+ "samos": {
+  "road_km": 1055.973545694672,
+  "bridges": 894,
+  "top8_km": [
+   41.2,
+   37.7,
+   34.8,
+   27.8,
+   22.8,
+   17.7,
+   17.1,
+   16.5
+  ],
+  "bridges_cutting_over_1km": 63
+ }
+}
